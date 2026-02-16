@@ -1,0 +1,36 @@
+/* Sett bakgrunn og tekstfarge */
+body {
+    background-color: #e0f7fa;
+    color: #333;
+    font-family: Arial, sans-serif;
+    margin: 0;
+    padding: 0;
+}
+
+/* Header */
+#main-header {
+    background-color: #00796b;
+    color: white;
+    padding: 20px;
+    text-align: center;
+}
+
+/* Seksjoner */
+section {
+    padding: 20px;
+    margin: 20px;
+}
+
+/* Bilde */
+img {
+    max-width: 100%;
+    height: auto;
+}
+
+/* Footer */
+#main-footer {
+    background-color: #00796b;
+    color: white;
+    text-align: center;
+    padding: 10px;
+}
